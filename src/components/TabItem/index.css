@@ -1,0 +1,22 @@
+.tab-item {
+  list-style: none;
+}
+
+.tab-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  padding-bottom: 6px;
+  transition: all 0.3s ease;
+}
+
+.tab-btn:hover {
+  color: #fec653;
+}
+
+.active-tab {
+  color: #fec653;
+  border-bottom: 2px solid #fec653;
+}
